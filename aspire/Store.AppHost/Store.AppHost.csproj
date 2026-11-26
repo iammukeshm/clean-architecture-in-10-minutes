@@ -1,0 +1,18 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.6.3">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Runs with plain `dotnet run`; the Aspire CLI bundle isn't needed for this sample. -->
+    <NoWarn>$(NoWarn);ASPIRE010</NoWarn>
+    <UserSecretsId>3f6d2a9e-6b1c-4c1e-9a52-7d4b8e2f1c10</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Store.Api\Store.Api.csproj" />
+  </ItemGroup>
+
+</Project>

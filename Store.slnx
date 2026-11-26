@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/aspire/">
+    <Project Path="aspire/Store.AppHost/Store.AppHost.csproj" />
+    <Project Path="aspire/Store.ServiceDefaults/Store.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Store.Api/Store.Api.csproj" />
+    <Project Path="src/Store.Application/Store.Application.csproj" />
+    <Project Path="src/Store.Domain/Store.Domain.csproj" />
+    <Project Path="src/Store.Infrastructure/Store.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Store.Domain.Tests/Store.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
